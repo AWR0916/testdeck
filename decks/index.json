@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "decks": [
+    {
+      "id": "standard",
+      "file": "standard.json",
+      "title": "人間性デッキ（標準）",
+      "default": true
+    },
+    {
+      "id": "sample",
+      "file": "sample.json",
+      "title": "リスナー質問（サンプル）",
+      "default": false
+    }
+  ]
+}
